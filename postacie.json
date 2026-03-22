@@ -1,0 +1,81 @@
+[
+  {
+    "id": "stanislaw-lem",
+    "name": "Stanisław Lem",
+    "ocean": {"O": 7.0, "C": 5.5, "E": 2.5, "A": 3.0, "N": 4.5},
+    "bio": "Wybitny myśliciel i wizjoner literatury, który przewidział nadejście internetu i wirtualnej rzeczywistości.",
+    "human_side": "Wiesz, że Lem kochał słodycze tak bardzo, że ukrywał je przed rodziną w garażu, a najważniejsze pomysły zapisywał na małych świstkach papieru, które potem gubił?",
+    "match_msg": "Twoje predyspozycje rezonują z jego intelektualną odwagą i zdolnością do patrzenia tam, gdzie inni widzą tylko pustkę."
+  },
+  {
+    "id": "witold-pilecki",
+    "name": "Witold Pilecki",
+    "ocean": {"O": 5.0, "C": 7.0, "E": 4.5, "A": 6.5, "N": 1.5},
+    "bio": "Oficer, który dobrowolnie dał się pojmać, by stworzyć ruch oporu wewnątrz obozu koncentracyjnego. Symbol niezłomności.",
+    "human_side": "Był nie tylko żołnierzem, ale i utalentowanym malarzem oraz poetą. Przed wojną zajmował się odnawianiem starych kościołów i opieką nad majątkiem rodzinnym.",
+    "match_msg": "Twoja siła zasad i poczucie misji to echo charakteru Pileckiego. Łączy Was odwaga, która nie szuka poklasku."
+  },
+  {
+    "id": "maria-curie",
+    "name": "Maria Skłodowska-Curie",
+    "ocean": {"O": 6.5, "C": 7.0, "E": 2.5, "A": 4.5, "N": 5.0},
+    "bio": "Pierwsza kobieta z Nagrodą Nobla i jedyna osoba, która otrzymała ją w dwóch różnych naukach.",
+    "human_side": "Mimo ogromnej sławy, Maria nigdy nie opatentowała odkrycia radu, bo uważała, że nauka należy do całej ludzkości. Kochała długie wyprawy rowerowe ze swoim mężem.",
+    "match_msg": "Twoja pracowitość i skupienie na celu przypominają metodę pracy Marii. Idziesz pod prąd, jeśli wierzysz w prawdę."
+  },
+  {
+    "id": "winston-churchill",
+    "name": "Winston Churchill",
+    "ocean": {"O": 6.0, "C": 5.0, "E": 7.0, "A": 3.5, "N": 4.5},
+    "bio": "Premier Wielkiej Brytanii, który swoją nieustępliwością i płomiennymi przemówieniami poprowadził kraj przez wojnę.",
+    "human_side": "W szkole uważano go za fatalnego ucznia, a sam twierdził, że 'sukces to przechodzenie od porażki do porażki bez utraty entuzjazmu'. Uwielbiał malować krajobrazy dla uspokojenia nerwów.",
+    "match_msg": "Masz w sobie charyzmę i energię lidera. Rezonujesz z kimś, kto w sytuacjach kryzysowych odnajduje swój żywioł."
+  },
+  {
+    "id": "stefan-banach",
+    "name": "Stefan Banach",
+    "ocean": {"O": 6.5, "C": 6.5, "E": 5.0, "A": 4.5, "N": 3.0},
+    "bio": "Matematyczny samouk, który stworzył fundamenty nowoczesnej analizy funkcjonalnej.",
+    "human_side": "Najważniejsze twierdzenia zapisywał na blatach stolików w kawiarni Szkockiej we Lwowie. Gdy kawiarnia była zamykana, matematycy musieli spisywać te wzory, zanim kelnerzy je zmazali.",
+    "match_msg": "Twój profil wskazuje na analityczną precyzję i zdolność do dostrzegania ukrytego porządku w chaosie."
+  },
+  {
+    "id": "nelson-mandela",
+    "name": "Nelson Mandela",
+    "ocean": {"O": 6.0, "C": 6.5, "E": 5.0, "A": 7.0, "N": 2.0},
+    "bio": "Bojownik o wolność, który po 27 latach w więzieniu potrafił przebaczyć swoim prześladowcom i zjednoczyć naród.",
+    "human_side": "Mandela twierdził, że strach jest czymś naturalnym, a odwaga to nie brak lęku, ale triumf nad nim. Uwielbiał boks i uważał, że sport ma moc zmieniania świata.",
+    "match_msg": "Twoja ugodowość połączona z wielką misją to rzadki dar. Rezonujesz z kimś, kto buduje mosty zamiast murów."
+  },
+  {
+    "id": "frida-kahlo",
+    "name": "Frida Kahlo",
+    "ocean": {"O": 6.8, "C": 4.0, "E": 4.5, "A": 5.0, "N": 7.0},
+    "bio": "Meksykańska malarka, która swoje cierpienie i skomplikowaną tożsamość zamieniła w światową ikonę sztuki.",
+    "human_side": "W swoim 'Błękitnym Domu' trzymała oswojone małpki, sarny, a nawet papugi, które siadały jej na ramionach podczas malowania autoportretów.",
+    "match_msg": "Masz w sobie intensywność i emocjonalną prawdę. Twoje predyspozycje rezonują z kimś, kto tworzy z głębi serca."
+  },
+  {
+    "id": "alan-turing",
+    "name": "Alan Turing",
+    "ocean": {"O": 7.0, "C": 6.5, "E": 1.5, "A": 4.0, "N": 5.5},
+    "bio": "Geniusz logiki, który złamał Enigmę. Człowiek, który dał początek erze komputerów.",
+    "human_side": "Turing był wybitnym biegaczem maratońskim – trenował tak ciężko, że otarł się o kwalifikację do igrzysk olimpijskich w 1948 roku.",
+    "match_msg": "Twój ślad w historii to introwertyczna pasja i logika. Szukasz rozwiązań tam, gdzie inni widzą tylko szum."
+  },
+  {
+    "id": "niccolo-machiavelli",
+    "name": "Niccolò Machiavelli",
+    "ocean": {"O": 6.5, "C": 6.0, "E": 4.0, "A": 1.5, "N": 3.5},
+    "bio": "Pisarz i polityk, który bez złudzeń opisał, jak działa władza i ludzka natura.",
+    "match_msg": "Twój realizm i chłodna kalkulacja to echo Machiavellego. Widzisz świat takim, jakim jest, a nie takim, jakim powinien być."
+  },
+  {
+    "id": "janusz-korczak",
+    "name": "Janusz Korczak",
+    "ocean": {"O": 6.0, "C": 6.5, "E": 4.0, "A": 7.0, "N": 3.0},
+    "bio": "Lekarz i pedagog, który do końca pozostał wierny swoim podopiecznym. Symbol miłości i odpowiedzialności.",
+    "human_side": "Pisał bajki dla dzieci, w których ukrywał ważne lekcje życia. Wierzył, że nie ma dzieci – są ludzie, tylko o innym bagażu doświadczeń.",
+    "match_msg": "Twoja predyspozycja do opieki i empatii to rezonans z Korczakiem. Łączy Was szlachetność, która nie zna granic."
+  }
+]
